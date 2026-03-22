@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: white;
+}
+
+/* Gradient Text */
+.gradient-text {
+  background: linear-gradient(to right, #ec4899, #3b82f6);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Badge */
+.badge {
+  background: #1f2937;
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+/* Buttons */
+.main-btn {
+  padding: 15px 30px;
+  border-radius: 50px;
+  font-weight: bold;
+  background: linear-gradient(to right, #ec4899, #3b82f6);
+  box-shadow: 0 0 20px #ec4899;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.main-btn:hover {
+  transform: scale(1.05);
+}
+
+.btn-small {
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: #1f2937;
+}
+
+/* Cards */
+.card {
+  background: #1f2937;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Swiper */
+.swiper {
+  width: 100%;
+  height: 300px;
+}
+
+.swiper-slide {
+  background: #1f2937;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* ✅ Image Styling */
+.swiper-slide img {
+  width: auto;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+/* Progress */
+.progress {
+  width: 100%;
+  background: #374151;
+  height: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+#progressBar {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(to right, #ec4899, #3b82f6);
+  border-radius: 10px;
+}
+
+/* Spinner */
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #374151;
+  border-top: 4px solid #ec4899;
+  border-radius: 50%;
+  margin: auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.hidden {
+  display: none;
+}

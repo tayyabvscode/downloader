@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free Video Downloader</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-YLLNBRPM83"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-YLLNBRPM83");
+    </script>
+
+    <!-- Swiper -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <!-- Lottie -->
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <header class="flex justify-between items-center p-4 max-w-6xl mx-auto">
+      <h1 class="text-xl font-bold gradient-text">Video Downloader</h1>
+      <button id="topDownloadBtn" class="btn-small">Download</button>
+    </header>
+
+    <!-- HERO -->
+    <section class="text-center max-w-4xl mx-auto px-4 mt-10">
+      <h2 class="text-4xl font-bold gradient-text mb-4">
+        Download Videos From Any Platform
+      </h2>
+      <p class="text-gray-400 mb-6">
+        Fast, Free & Unlimited Video Downloads in HD Quality
+      </p>
+
+      <div class="flex justify-center gap-4 mb-6">
+        <span>⭐⭐⭐⭐⭐ 4.8 Rating</span>
+        <span class="badge">10M+ Downloads</span>
+      </div>
+
+      <lottie-player
+        src="https://assets9.lottiefiles.com/packages/lf20_jcikwtux.json"
+        background="transparent"
+        speed="1"
+        loop
+        autoplay
+      ></lottie-player>
+
+      <button id="installBtn" class="main-btn">INSTALL NOW</button>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="max-w-5xl mx-auto mt-16 grid md:grid-cols-3 gap-6 px-4">
+      <div class="card">⚡ Fast Downloads</div>
+      <div class="card">🎥 HD Quality</div>
+      <div class="card">🔒 Safe & Secure</div>
+    </section>
+
+    <!-- SCREENSHOTS -->
+    <section class="max-w-5xl mx-auto mt-16 px-4">
+      <h3 class="text-center text-2xl mb-6">App Preview</h3>
+
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="images/1.png" alt="Screenshot 1" />
+          </div>
+          <div class="swiper-slide">
+            <img src="images/2.png" alt="Screenshot 2" />
+          </div>
+          <div class="swiper-slide">
+            <img src="images/3.png" alt="Screenshot 3" />
+          </div>
+        </div>
+
+        <!-- Optional Controls -->
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <!-- PROGRESS -->
+    <div id="progressBox" class="hidden max-w-md mx-auto mt-6 px-4 text-center">
+      <p id="statusText">Downloading APK... 0%</p>
+
+      <div class="progress">
+        <div id="progressBar"></div>
+      </div>
+
+      <div id="installing" class="hidden mt-4">
+        <div class="spinner"></div>
+        <p>Installing...</p>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="text-center text-gray-500 mt-20 mb-6">
+      © 2026 Video Downloader. All rights reserved.
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+      new Swiper(".mySwiper", {
+        loop: true,
+        autoplay: { delay: 2000 },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+      });
+    </script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
